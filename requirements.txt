@@ -4,9 +4,9 @@ altair>=5.0.0
 rdkit==2025.09.3
 peptides
 joblib
-rasar
 numpy==1.26.4
 mordred==1.2.0
 pandas==2.2.3
-pyarrow==17.0.0
+pyarrow==19.0.1
 scikit-learn==1.5.2
+Pillow
