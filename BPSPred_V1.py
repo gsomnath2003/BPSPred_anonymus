@@ -3439,24 +3439,7 @@ if page == "🏠  Home":
                     f"Unable to process the uploaded FASTA file: {e}"
                 )
 
-    # FOOTER
-    st.markdown("""
-    <div style="
-        text-align:center;
-        margin-top:45px;
-        padding:18px 0;
-        border-top:1px solid #DCECF2;
-        font-size:15px;
-        font-weight:700;
-        color:#0F4C81;
-    ">
-        BPSPred
-        <span style="margin:0 18px;color:#7AA6C2;">•</span>
-        DTC Laboratory
-        <span style="margin:0 18px;color:#7AA6C2;">•</span>
-        Jadavpur University
-    </div>
-    """, unsafe_allow_html=True)
+ 
 
 #script developed by Somnath Ghosh & Souvik Pore
 #Drug Theoritics and Cheminformetics Laboratory
