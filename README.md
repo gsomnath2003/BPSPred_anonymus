@@ -16,7 +16,7 @@ The first module provides a multi-endpoint framework for evaluating the safety p
 
 ### Module 2.0 – Proinflammatory Risk Prediction
 
-The second module extends BPSPred by introducing a dedicated framework for assessing the proinflammatory risk potential of peptides. It supports batch processing through Manual, Excel, and FASTA inputs.
+The second module extends BPSPred by introducing a dedicated framework for assessing peptides' proinflammatory risk potential. It supports batch processing through Manual, Excel, and FASTA inputs.
 
 ## Key Features
 
@@ -31,15 +31,7 @@ The second module extends BPSPred by introducing a dedicated framework for asses
 - **Individual analysis:** Peptide sequences in standard one-letter amino acid notation.
 - **Batch analysis:** Manula, Excel, and FASTA files containing peptide sequences in the designated column.
 
-## Development Team
-
-**Principal Investigator:** Prof. Kunal Roy
-
-**Developers:** Somnath Ghosh and Souvik Pore
-
-**Drug Theoretics and Cheminformatics Laboratory (DTC Lab)**  
-Department of Pharmaceutical Technology, Jadavpur University, Kolkata, India.
 
 ## Disclaimer
 
-BPSPred is intended sololy for research purposes. Its predictions should not be considered definitive evidence of biological activity or safety and should be interpreted alongside appropriate experimental validation.
+BPSPred is intended solely for research purposes. Its predictions should not be considered definitive evidence of biological activity or safety and should be interpreted alongside appropriate experimental validation.
