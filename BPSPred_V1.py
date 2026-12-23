@@ -2322,7 +2322,6 @@ elif page == "📧  Contact Us":
         <div class="home-title">
             Contact <span>Us</span>
         </div>
-
         <div class="home-subtitle">
             Get in touch with the BPSPred development team.
         </div>
@@ -2330,58 +2329,52 @@ elif page == "📧  Contact Us":
         unsafe_allow_html=True
     )
 
-    st.markdown("<br><br>", unsafe_allow_html=True)
+    st.markdown("---")
+
+    st.markdown("""
+    <style>
+    .contact-card {
+        max-width: 700px;
+        margin: 35px auto;
+        padding: 40px 25px;
+        text-align: center;
+        background: #F0F7FC;
+        border: 1px solid #C9DFEA;
+        border-radius: 15px;
+    }
+    </style>
+
+    <div class="contact-card">
+        <div style="font-size:45px;">📧</div>
+    </div>
+    """, unsafe_allow_html=True)
+
+    # Text rendered natively by Streamlit
+    st.markdown(
+        "<h2 style='text-align:center; color:#0F4C81;'>Contact Information</h2>",
+        unsafe_allow_html=True
+    )
 
     st.markdown(
         """
-        <div style="
-            max-width: 750px;
-            margin: 30px auto;
-            padding: 45px 35px;
-            text-align: center;
-            background: linear-gradient(135deg, #F0F7FC, #E8F4F5);
-            border: 1px solid #C9DFEA;
-            border-radius: 18px;
-            box-shadow: 0 4px 15px rgba(15,76,129,0.08);
-        ">
+        <p style="text-align:center; color:#425466; font-size:16px;">
+        Contact details for queries, technical assistance,
+        and collaborations regarding BPSPred will be made available soon.
+        </p>
+        """,
+        unsafe_allow_html=True
+    )
 
-            <div style="font-size: 48px; margin-bottom: 15px;">
-                📧
-            </div>
-
-            <div style="
-                font-size: 27px;
-                font-weight: 700;
-                color: #0F4C81;
-                margin-bottom: 12px;
-            ">
-                Contact Information
-            </div>
-
-            <div style="
-                font-size: 16px;
-                color: #425466;
-                line-height: 1.7;
-            ">
-                For queries, technical assistance, collaborations,
-                or further information regarding BPSPred,
-                please stay tuned.
-            </div>
-
-            <div style="
-                display: inline-block;
-                margin-top: 22px;
-                padding: 9px 25px;
-                background: #0F4C81;
-                color: white;
-                border-radius: 25px;
-                font-size: 14px;
-                font-weight: 600;
-                letter-spacing: 0.5px;
-            ">
-                COMING SOON
-            </div>
-
+    st.markdown(
+        """
+        <div style="text-align:center; margin-top:20px;">
+            <span style="
+                background:#0F4C81;
+                color:#FFFFFF;
+                padding:10px 24px;
+                border-radius:20px;
+                font-weight:bold;
+            ">COMING SOON</span>
         </div>
         """,
         unsafe_allow_html=True
