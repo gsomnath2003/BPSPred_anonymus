@@ -2307,8 +2307,7 @@ elif page == "📖  User Manual":
     <h3 style="color:#0F4C81;">5. Cite Us</h3>
 
     <p>
-    <strong>Reference</strong> will be available soon. Still then one can use the expert system
-    acknowledging DTC Laboratory, Jadavpur University.
+    <strong>Reference</strong> will be available soon.
     </p>
 
     """, unsafe_allow_html=True)
