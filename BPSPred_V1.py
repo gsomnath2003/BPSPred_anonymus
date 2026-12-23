@@ -2317,22 +2317,6 @@ elif page == "📖  User Manual":
 # CONTACT US
 elif page == "📧  Contact Us":
 
-    from PIL import Image
-    from io import BytesIO
-
-    # Load photographs
-    contact_images = joblib.load("input.joblib")
-
-    contact_img1 = Image.open(
-        BytesIO(contact_images["image1"])
-    )
-    contact_img2 = Image.open(
-        BytesIO(contact_images["image2"])
-    )
-    contact_img3 = Image.open(
-        BytesIO(contact_images["image3"])
-    )
-
     st.markdown(
         """
         <div class="home-title">
@@ -2340,97 +2324,68 @@ elif page == "📧  Contact Us":
         </div>
 
         <div class="home-subtitle">
-            For queries, technical assistance,
-            or information regarding BPSPred Contact individuals.
+            Get in touch with the BPSPred development team.
         </div>
         """,
         unsafe_allow_html=True
     )
 
-    st.markdown("<br>", unsafe_allow_html=True)
+    st.markdown("<br><br>", unsafe_allow_html=True)
 
-    # PRINCIPAL INVESTIGATOR
-    st.markdown("""
-    <h3 style="color:#0F4C81;">Principal Investigator</h3>
-    """, unsafe_allow_html=True)
+    st.markdown(
+        """
+        <div style="
+            max-width: 750px;
+            margin: 30px auto;
+            padding: 45px 35px;
+            text-align: center;
+            background: linear-gradient(135deg, #F0F7FC, #E8F4F5);
+            border: 1px solid #C9DFEA;
+            border-radius: 18px;
+            box-shadow: 0 4px 15px rgba(15,76,129,0.08);
+        ">
 
-    col1, col2 = st.columns([4.5, 1.5])
+            <div style="font-size: 48px; margin-bottom: 15px;">
+                📧
+            </div>
 
-    with col1:
-        st.markdown("""
-        <div style="line-height:1.7; margin-left:10px; margin-bottom:25px;">
-        <span style="font-size:22px; font-weight:bold;">
-        Prof. Kunal Roy
-        </span><br>
-        Drug Theoretics and Cheminformatics Laboratory<br>
-        Department of Pharmaceutical Technology<br>
-        Jadavpur University, Kolkata, India<br>
-        <a href="mailto:kunal.roy@jadavpuruniversity.in">
-        kunal.roy@jadavpuruniversity.in
-        </a>
+            <div style="
+                font-size: 27px;
+                font-weight: 700;
+                color: #0F4C81;
+                margin-bottom: 12px;
+            ">
+                Contact Information
+            </div>
+
+            <div style="
+                font-size: 16px;
+                color: #425466;
+                line-height: 1.7;
+            ">
+                For queries, technical assistance, collaborations,
+                or further information regarding BPSPred,
+                please stay tuned.
+            </div>
+
+            <div style="
+                display: inline-block;
+                margin-top: 22px;
+                padding: 9px 25px;
+                background: #0F4C81;
+                color: white;
+                border-radius: 25px;
+                font-size: 14px;
+                font-weight: 600;
+                letter-spacing: 0.5px;
+            ">
+                COMING SOON
+            </div>
+
         </div>
-        """, unsafe_allow_html=True)
-
-    with col2:
-        st.image(contact_img1, width= 180)
-
-    st.divider()
-
-    # DEVELOPERS
-    st.markdown("""
-    <h3 style="color:#0F4C81;">Developed by</h3>
-    """, unsafe_allow_html=True)
-
-    col1, col2 = st.columns(2)
-
-    # Developer 1
-    with col1:
-
-        text_col, image_col = st.columns([2.5, 1.5])
-
-        with text_col:
-            st.markdown("""
-            <div style="line-height:1.7;">
-            <span style="font-size:22px; font-weight:bold;">
-            Somnath Ghosh
-            </span><br>
-            Drug Theoretics and Cheminformatics Laboratory<br>
-            Department of Pharmaceutical Technology<br>
-            Jadavpur University, Kolkata, India<br>
-            <a href="mailto:gsomnath9734@gmail.com">
-            gsomnath9734@gmail.com
-            </a>
-            </div>
-            """, unsafe_allow_html=True)
-
-        with image_col:
-            st.image(
-                contact_img2.resize((150, 165)),
-                width=150
-            )
-
-    # Developer 2
-    with col2:
-
-        text_col, image_col = st.columns([2.5, 1.5])
-
-        with text_col:
-            st.markdown("""
-            <div style="line-height:1.7;">
-            <span style="font-size:22px; font-weight:bold;">
-            Souvik Pore
-            </span><br>
-            Drug Theoretics and Cheminformatics Laboratory<br>
-            Department of Pharmaceutical Technology<br>
-            Jadavpur University, Kolkata, India<br>
-            <a href="mailto:souvikpore123@gmail.com">
-            souvikpore123@gmail.com
-            </a>
-            </div>
-            """, unsafe_allow_html=True)
-
-        with image_col:
-            st.image(contact_img3, width=150)
+        """,
+        unsafe_allow_html=True
+    )
 
 # =========================================================================================================================================================================
                                                         #MODULE 2.0#
